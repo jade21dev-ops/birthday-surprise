@@ -1,0 +1,82 @@
+
+.lock-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 50% 30%, #fff 0%, transparent 45%),
+    linear-gradient(145deg, #fff5f0, #f2d9d7);
+  transition: opacity .8s ease, visibility .8s ease;
+}
+
+.lock-screen.unlocked {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.lock-card {
+  width: min(390px, 100%);
+  padding: 35px 25px;
+  text-align: center;
+  background: #fffdf9;
+  border: 1px solid #ead7cd;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px #70444b20;
+}
+
+.lock-envelope {
+  font-size: 76px;
+  margin: 15px 0;
+  animation: heartbeat 2s infinite;
+}
+
+.lock-card h1 {
+  font: 400 43px var(--script);
+  color: var(--deep-rose);
+  margin: 15px 0;
+}
+
+.lock-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.lock-input {
+  width: 100%;
+  padding: 15px;
+  margin: 18px 0 12px;
+  border: 1px solid #e5c9c4;
+  border-radius: 12px;
+  background: #fffaf7;
+  color: var(--ink);
+  text-align: center;
+  font-size: 16px;
+  outline: none;
+}
+
+.lock-input:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 3px #e8a0a822;
+}
+
+.lock-button {
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 40px;
+  background: linear-gradient(110deg, #c9a471, #f1d9a9);
+  color: #60453e;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lock-error {
+  min-height: 25px;
+  color: #bd596e !important;
+  font-size: 12px !important;
+}
