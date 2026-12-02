@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff7f2">
+  <meta name="description" content="A little story, created with love for Pravallika.">
+  <title>FOREVER — A Story of Us ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/animations.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+  <div class="ambient-hearts" id="ambientHearts" aria-hidden="true"></div>
+
+  <div class="progress-track">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <header class="app-header">
+    <a href="#" class="brand" aria-label="Forever home">FOREVER<span>♡</span></a>
+    <div class="header-right">
+      <span class="chapter" id="chapter">01 / 10</span>
+      <button class="music-button" id="musicToggle" aria-label="Play background music" title="Background music">
+        <span id="musicIcon">♫</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="experience">
+
+    <!-- 01: OPENING -->
+    <section class="screen active" data-title="A Little Surprise">
+      <div class="screen-content opening-content">
+        <span class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</span>
+
+        <div class="envelope-wrap">
+          <div class="envelope-heart">♡</div>
+          <div class="envelope">
+            <div class="envelope-back"></div>
+            <div class="letter-paper">
+              <span>To my love</span>
+              <b>Pravallika</b>
+              <span>With all my heart</span>
+            </div>
+            <div class="envelope-flap"></div>
+          </div>
+        </div>
+
+        <h1 class="display-title">A story written<br>with love...</h1>
+        <p class="body-copy">I made something special for you. Take a little journey with me.</p>
+
+        <div class="signature-line">Only for you, my love ♡</div>
+      </div>
+
+      <button class="next-button" data-next>
+        Open My Heart <span>♡ →</span>
+      </button>
+    </section>
+
+    <!-- 02: BIRTHDAY -->
+    <section class="screen" data-title="Happy Birthday">
+      <div class="screen-content">
+        <span class="eyebrow">TODAY IS ALL ABOUT YOU</span>
+        <div class="birthday-cake">
+          <div class="cake-candle"><i></i></div>
+          <div class="cake-top"></div>
+          <div class="cake-body"></div>
+          <div class="cake-plate"></div>
+          <span class="cake-decoration">♡</span>
+        </div>
+
+        <h1 class="display-title">Happy Birthday</h1>
+        <h2 class="name-title">My Pravallika</h2>
+        <p class="body-copy">The world became a little more beautiful on the day you were born. And my world became beautiful because of you.</p>
+      </div>
+
+      <button class="next-button" data-next>Click Here <span>❤️ →</span></button>
+    </section>
+
+    <!-- 03: WISH -->
+    <section class="screen" data-title="My Wishes">
+      <div class="screen-content">
+        <span class="eyebrow">A WISH FROM MY HEART</span>
+        <div class="illustration-icon">✧</div>
+        <h2 class="display-title">May Life Give You<br>Everything Beautiful</h2>
+        <p class="body-copy">May your smile always shine, your dreams find their way to reality, and your heart always be surrounded by happiness.</p>
+        <div class="wish-list">
+          <span>More smiles</span>
+          <span>Beautiful dreams</span>
+          <span>Endless happiness</span>
+        </div>
+        <div class="signature-line">You deserve it all, beautiful.</div>
+      </div>
+
+      <button class="next-button" data-next>One More Thing <span>♡ →</span></button>
+    </section>
+
+    <!-- 04: LOVE -->
+    <section class="screen" data-title="You Are Special">
+      <div class="screen-content">
+        <span class="eyebrow">SOMETHING I WANT YOU TO KNOW</span>
+        <div class="big-heart">♡</div>
+        <h2 class="display-title">You Are My<br>Favorite Person</h2>
+        <p class="body-copy">You are my happiness in ordinary moments, my favorite thought on busy days, and the person I want beside me through every chapter of life.</p>
+        <div class="signature-line">My today, my tomorrow, my forever.</div>
+      </div>
+
+      <button class="next-button" data-next>Let's Remember Us <span>❤️ →</span></button>
+    </section>
+
+    <!-- 05: MEMORY ONE -->
+    <section class="screen memory-screen" data-title="Our First Memory">
+      <div class="screen-content">
+        <span class="eyebrow">A PIECE OF OUR STORY · 01</span>
+        <h2 class="display-title">A Moment To Keep</h2>
+        <figure class="memory-frame">
+          <img src="assets/photos/memory-01.jpg" alt="Our first special memory" loading="eager">
+          <figcaption>One picture, a thousand feelings.</figcaption>
+        </figure>
+        <p class="body-copy">Some moments become memories. Some memories become a part of us.</p>
+      </div>
+
+      <button class="next-button" data-next>Next Memory <span>♡ →</span></button>
+    </section>
+
+    <!-- 06: MEMORY TWO -->
+    <section class="screen memory-screen" data-title="Your Smile">
+      <div class="screen-content">
+        <span class="eyebrow">A PIECE OF OUR STORY · 02</span>
+        <h2 class="display-title">Your Beautiful Smile</h2>
+        <figure class="memory-frame tilt-right">
+          <img src="assets/photos/memory-02.jpg" alt="A beautiful memory of us" loading="lazy">
+          <figcaption>My favorite view, always.</figcaption>
+        </figure>
+        <p class="body-copy">If happiness had a picture, I think it would look a lot like you.</p>
+      </div>
+
+      <button class="next-button" data-next>Next Memory <span>♡ →</span></button>
+    </section>
+
+    <!-- 07: MEMORY THREE -->
+    <section class="screen memory-screen" data-title="Our Little World">
+      <div class="screen-content">
+        <span class="eyebrow">A PIECE OF OUR STORY · 03</span>
+        <h2 class="display-title">Our Little World</h2>
+        <figure class="memory-frame">
+          <img src="assets/photos/memory-03.jpg" alt="Another beautiful memory together" loading="lazy">
+          <figcaption>Anywhere with you feels special.</figcaption>
+        </figure>
+        <p class="body-copy">I don't need perfect days. I just need little moments with you.</p>
+      </div>
+
+      <button class="next-button" data-next>One Last Memory <span>♡ →</span></button>
+    </section>
+
+    <!-- 08: MEMORY FOUR -->
+    <section class="screen memory-screen" data-title="Forever Together">
+      <div class="screen-content">
+        <span class="eyebrow">A PIECE OF OUR STORY · 04</span>
+        <h2 class="display-title">Forever & Always</h2>
+        <figure class="memory-frame tilt-right">
+          <img src="assets/photos/memory-04.jpg" alt="A favorite moment together" loading="lazy">
+          <figcaption>My favorite story is the one with you.</figcaption>
+        </figure>
+        <p class="body-copy">Four little pictures, countless beautiful feelings. And so many memories still waiting for us.</p>
+      </div>
+
+      <button class="next-button" data-next>Something From My Heart <span>♡ →</span></button>
+    </section>
+
+    <!-- 09: APOLOGY -->
+    <section class="screen apology-screen" data-title="A Promise">
+      <div class="screen-content">
+        <span class="eyebrow">THERE'S SOMETHING I NEED TO SAY</span>
+        <div class="couple-art" aria-label="A couple holding hands">👩‍❤️‍👨</div>
+        <h2 class="display-title">I'm Sorry,<br>My Love</h2>
+
+        <div class="letter-message">
+          <p>I'm truly sorry for missing this special time with you this year too.</p>
+
+          <p>I promised I would be there, and I know I couldn't keep that promise this time. I wish I could have been right beside you, celebrating your special day.</p>
+
+          <p>But please know that I haven't forgotten. I'll be there soon, and we will meet, hold hands, smile together and make beautiful memories.</p>
+
+          <p>Until then, keep a little space for me in your heart. I'm sending you all my love. ❤️</p>
+        </div>
+      </div>
+
+      <button class="next-button" data-next>One Last Message <span>❤️ →</span></button>
+    </section>
+
+    <!-- 10: FINAL -->
+    <section class="screen final-screen" data-title="Missing You">
+      <div class="screen-content">
+        <span class="eyebrow">IF ONLY I COULD BE THERE RIGHT NOW</span>
+        <div class="final-heart">♥</div>
+
+        <h1 class="display-title">Missing You<br>Badly...</h1>
+
+        <p class="body-copy">I wish I could hold your hand, look into your eyes and wish you in person. Distance keeps us apart for now, but you are always close to my heart.</p>
+
+        <h2 class="name-title">Until We Meet Again</h2>
+
+        <div class="signature-line final-signature">
+          Forever yours,<br>
+          <strong>Sankar</strong> ❤️
+        </div>
+
+        <div class="developer-credit">DESIGNED & DEVELOPED WITH LOVE BY SANKAR</div>
+      </div>
+
+      <button class="next-button restart-button" id="restartButton">
+        Read Our Story Again <span>↻</span>
+      </button>
+    </section>
+
+  </main>
+
+  <footer class="bottom-info">
+    <span id="pageName">A Little Surprise</span>
+    <span id="pageNumber">01 / 10</span>
+  </footer>
+
+</body>
+</html>
