@@ -1,4 +1,3 @@
-
 :root {
   --bg: #fff8f4;
   --cream: #fff1e9;
@@ -14,9 +13,7 @@
   --script: "Great Vibes", cursive;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
   min-height: 100%;
@@ -36,9 +33,7 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
-button {
-  font: inherit;
-}
+button { font: inherit; }
 
 button:focus-visible,
 a:focus-visible {
@@ -86,22 +81,11 @@ a:focus-visible {
   text-decoration: none;
 }
 
-.brand span {
-  color: var(--gold);
-  margin-left: 5px;
-}
+.brand span { color: var(--gold); margin-left: 5px; }
 
-.header-right {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
+.header-right { display: flex; align-items: center; gap: 16px; }
 
-.chapter {
-  color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 2px;
-}
+.chapter { color: var(--muted); font-size: 10px; letter-spacing: 2px; }
 
 .music-button {
   width: 40px;
@@ -117,15 +101,9 @@ a:focus-visible {
   box-shadow: 0 5px 15px #71434a12;
 }
 
-.music-button.playing {
-  animation: musicGlow 1.7s infinite;
-}
+.music-button.playing { animation: musicGlow 1.7s infinite; }
 
-#experience {
-  width: 100%;
-  height: 100svh;
-  position: relative;
-}
+#experience { width: 100%; height: 100svh; position: relative; }
 
 .screen {
   display: none;
@@ -150,11 +128,7 @@ a:focus-visible {
   animation: screenEnter .8s cubic-bezier(.2,.7,.2,1) both;
 }
 
-.screen-content {
-  width: min(680px, 100%);
-  margin: auto;
-  padding: 12px 0;
-}
+.screen-content { width: min(680px, 100%); margin: auto; padding: 12px 0; }
 
 .eyebrow {
   display: block;
@@ -191,15 +165,9 @@ a:focus-visible {
   margin: 20px auto;
 }
 
-.signature-line {
-  font-family: var(--script);
-  font-size: 27px;
-  color: var(--deep-rose);
-  margin: 24px 0;
-}
+.signature-line { font-family: var(--script); font-size: 27px; color: var(--deep-rose); margin: 24px 0; }
 
 /* Opening envelope */
-
 .envelope-wrap {
   height: 175px;
   width: 230px;
@@ -218,11 +186,7 @@ a:focus-visible {
   box-shadow: 0 15px 35px #9e596e26;
 }
 
-.envelope-back {
-  position: absolute;
-  inset: 0;
-  background: #e5b7b1;
-}
+.envelope-back { position: absolute; inset: 0; background: #e5b7b1; }
 
 .letter-paper {
   position: absolute;
@@ -243,10 +207,7 @@ a:focus-visible {
   animation: letterRise 3s ease-in-out infinite alternate;
 }
 
-.letter-paper b {
-  font: 400 29px var(--script);
-  color: var(--deep-rose);
-}
+.letter-paper b { font: 400 29px var(--script); color: var(--deep-rose); }
 
 .envelope-flap {
   position: absolute;
@@ -268,13 +229,7 @@ a:focus-visible {
 }
 
 /* Cake */
-
-.birthday-cake {
-  position: relative;
-  width: 180px;
-  height: 160px;
-  margin: 15px auto;
-}
+.birthday-cake { position: relative; width: 180px; height: 160px; margin: 15px auto; }
 
 .cake-body {
   position: absolute;
@@ -299,15 +254,7 @@ a:focus-visible {
   border-bottom: 5px dotted #e1a4a3;
 }
 
-.cake-plate {
-  position: absolute;
-  bottom: 6px;
-  left: 0;
-  width: 180px;
-  height: 15px;
-  border-radius: 50%;
-  background: #e6c9a5;
-}
+.cake-plate { position: absolute; bottom: 6px; left: 0; width: 180px; height: 15px; border-radius: 50%; background: #e6c9a5; }
 
 .cake-candle {
   position: absolute;
@@ -332,31 +279,12 @@ a:focus-visible {
   animation: candleGlow .8s infinite alternate;
 }
 
-.cake-decoration {
-  position: absolute;
-  z-index: 3;
-  bottom: 36px;
-  left: 81px;
-  color: white;
-  font-size: 22px;
-}
+.cake-decoration { position: absolute; z-index: 3; bottom: 36px; left: 81px; color: white; font-size: 22px; }
 
 /* Wishes */
+.illustration-icon { font-size: 80px; color: var(--gold); margin: 20px; animation: sparkle 3s infinite; }
 
-.illustration-icon {
-  font-size: 80px;
-  color: var(--gold);
-  margin: 20px;
-  animation: sparkle 3s infinite;
-}
-
-.wish-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  margin: 30px 0;
-}
+.wish-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 30px 0; }
 
 .wish-list span {
   padding: 10px 16px;
@@ -368,8 +296,7 @@ a:focus-visible {
   letter-spacing: .5px;
 }
 
-.big-heart,
-.final-heart {
+.big-heart, .final-heart {
   color: #d88d9a;
   font-size: 82px;
   margin: 20px;
@@ -378,11 +305,7 @@ a:focus-visible {
 }
 
 /* Photo memories */
-
-.memory-screen {
-  background:
-    radial-gradient(ellipse at 50% 35%, #fffefd, #fff7f1 60%, #f2ded8);
-}
+.memory-screen { background: radial-gradient(ellipse at 50% 35%, #fffefd, #fff7f1 60%, #f2ded8); }
 
 .memory-frame {
   width: min(330px, 82vw);
@@ -395,40 +318,23 @@ a:focus-visible {
   transition: transform .5s;
 }
 
-.memory-frame.tilt-right {
-  transform: rotate(2deg);
-}
+.memory-frame.tilt-right { transform: rotate(2deg); }
 
 .memory-frame img {
   display: block;
   width: 100%;
   height: clamp(220px, 36vh, 330px);
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   background: #f0dfd8;
 }
 
-.memory-frame figcaption {
-  font: 400 27px var(--script);
-  color: var(--deep-rose);
-  padding-top: 12px;
-}
-
-.memory-screen .body-copy {
-  font-size: 16px;
-}
+.memory-frame figcaption { font: 400 27px var(--script); color: var(--deep-rose); padding-top: 12px; }
+.memory-screen .body-copy { font-size: 16px; }
 
 /* Apology */
-
-.apology-screen {
-  background:
-    radial-gradient(ellipse at 50% 20%, #fffefd, #fff4f1 60%, #f2deda);
-}
-
-.couple-art {
-  font-size: 70px;
-  margin: 18px auto;
-  animation: heartbeat 2s infinite;
-}
+.apology-screen { background: radial-gradient(ellipse at 50% 20%, #fffefd, #fff4f1 60%, #f2deda); }
+.couple-art { font-size: 70px; margin: 18px auto; animation: heartbeat 2s infinite; }
 
 .letter-message {
   width: min(590px, 100%);
@@ -441,47 +347,17 @@ a:focus-visible {
   box-shadow: 0 12px 35px #8e596e0c;
 }
 
-.letter-message p {
-  font: 400 15px/1.9 var(--serif);
-  color: var(--muted);
-  margin: 0 0 16px;
-}
-
-.letter-message p:last-child {
-  margin-bottom: 0;
-}
+.letter-message p { font: 400 15px/1.9 var(--serif); color: var(--muted); margin: 0 0 16px; }
+.letter-message p:last-child { margin-bottom: 0; }
 
 /* Ending */
-
-.final-screen {
-  background:
-    radial-gradient(ellipse at 50% 35%, #fff 0%, #f9e8e5 55%, #edcfcf 100%);
-}
-
-.final-heart {
-  color: #d37e90;
-  font-size: 75px;
-}
-
-.final-signature {
-  font-size: 32px;
-  line-height: 1.5;
-}
-
-.final-signature strong {
-  font-weight: 400;
-  color: var(--gold);
-}
-
-.developer-credit {
-  margin-top: 40px;
-  font-size: 8px;
-  letter-spacing: 3px;
-  color: #ae8a7f;
-}
+.final-screen { background: radial-gradient(ellipse at 50% 35%, #fff 0%, #f9e8e5 55%, #edcfcf 100%); }
+.final-heart { color: #d37e90; font-size: 75px; }
+.final-signature { font-size: 32px; line-height: 1.5; }
+.final-signature strong { font-weight: 400; color: var(--gold); }
+.developer-credit { margin-top: 40px; font-size: 8px; letter-spacing: 3px; color: #ae8a7f; }
 
 /* Navigation */
-
 .next-button {
   position: absolute;
   bottom: max(48px, env(safe-area-inset-bottom));
@@ -503,13 +379,8 @@ a:focus-visible {
   z-index: 5;
 }
 
-.next-button:active {
-  transform: translateX(-50%) scale(.96);
-}
-
-.next-button span {
-  margin-left: 9px;
-}
+.next-button:active { transform: translateX(-50%) scale(.96); }
+.next-button span { margin-left: 9px; }
 
 .bottom-info {
   position: fixed;
@@ -529,117 +400,41 @@ a:focus-visible {
 }
 
 /* Ambient hearts */
-
-.ambient-hearts {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 2;
-}
-
-.floating-heart {
-  position: absolute;
-  bottom: -35px;
-  color: #d99aa4;
-  opacity: 0;
-  animation: floatHeart var(--duration) linear forwards;
-}
+.ambient-hearts { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 2; }
+.floating-heart { position: absolute; bottom: -35px; color: #d99aa4; opacity: 0; animation: floatHeart var(--duration) linear forwards; }
 
 @keyframes screenEnter {
   from { opacity: 0; transform: translateY(18px) scale(.985); }
   to { opacity: 1; transform: translateY(0) scale(1); }
 }
-
-@keyframes heartbeat {
-  50% { transform: scale(1.13); }
-}
-
-@keyframes letterRise {
-  to { transform: translateY(-16px); }
-}
-
-@keyframes candleGlow {
-  to { filter: brightness(1.3); transform: scale(1.1) rotate(5deg); }
-}
-
-@keyframes sparkle {
-  50% { transform: rotate(15deg) scale(1.1); }
-}
-
-@keyframes musicGlow {
-  50% { box-shadow: 0 0 0 8px #d99aa433; }
-}
-
-@keyframes floatHeart {
-  10% { opacity: .5; }
-  100% { transform: translateY(-110vh) rotate(40deg); opacity: 0; }
-}
+@keyframes heartbeat { 50% { transform: scale(1.13); } }
+@keyframes letterRise { to { transform: translateY(-16px); } }
+@keyframes candleGlow { to { filter: brightness(1.3); transform: scale(1.1) rotate(5deg); } }
+@keyframes sparkle { 50% { transform: rotate(15deg) scale(1.1); } }
+@keyframes musicGlow { 50% { box-shadow: 0 0 0 8px #d99aa433; } }
+@keyframes floatHeart { 10% { opacity: .5; } 100% { transform: translateY(-110vh) rotate(40deg); opacity: 0; } }
 
 @media (min-width: 800px) {
-  .screen-content {
-    padding-top: 20px;
-  }
-
-  .memory-frame {
-    width: 350px;
-  }
+  .screen-content { padding-top: 20px; }
+  .memory-frame { width: 350px; }
 }
 
 @media (max-width: 480px) {
-  .app-header {
-    height: 60px;
-    padding: 0 17px;
-  }
-
-  .screen {
-    padding: 78px 18px 112px;
-  }
-
-  .display-title {
-    font-size: clamp(3rem, 13vw, 4.2rem);
-  }
-
-  .body-copy {
-    font-size: 16px;
-  }
-
-  .letter-message {
-    padding: 18px;
-  }
-
-  .letter-message p {
-    font-size: 14px;
-  }
-
-  .memory-frame img {
-    height: 29vh;
-    min-height: 185px;
-  }
-
-  .next-button {
-    min-height: 50px;
-    bottom: max(42px, env(safe-area-inset-bottom));
-  }
+  .app-header { height: 60px; padding: 0 17px; }
+  .screen { padding: 78px 18px 112px; }
+  .display-title { font-size: clamp(3rem, 13vw, 4.2rem); }
+  .body-copy { font-size: 16px; }
+  .letter-message { padding: 18px; }
+  .letter-message p { font-size: 14px; }
+  .memory-frame img { height: 29vh; min-height: 185px; }
+  .next-button { min-height: 50px; bottom: max(42px, env(safe-area-inset-bottom)); }
 }
 
 @media (max-height: 700px) {
-  .screen {
-    justify-content: flex-start;
-    padding-top: 75px;
-  }
-
-  .memory-frame img {
-    height: 27vh;
-  }
-
-  .display-title {
-    margin: 12px 0;
-  }
-
-  .body-copy {
-    margin: 12px auto;
-  }
+  .screen { justify-content: flex-start; padding-top: 75px; }
+  .memory-frame img { height: 27vh; }
+  .display-title { margin: 12px 0; }
+  .body-copy { margin: 12px auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
