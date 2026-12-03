@@ -9,6 +9,18 @@
   const pageName = document.getElementById("pageName");
   const restartButton = document.getElementById("restartButton");
 
+  // Use the four photos that are actually present in the repository root.
+  const memoryPhotos = [
+    "WhatsApp%20Image%202026-12-02%20at%209.52.02%20PM.jpeg",
+    "WhatsApp%20Image%202026-12-02%20at%209.52.03%20PM.jpeg",
+    "WhatsApp%20Image%202026-12-02%20at%209.52.03%20PM%20(1).jpeg",
+    "WhatsApp%20Image%202026-12-02%20at%209.52.03%20PM%20(2).jpeg"
+  ];
+
+  document.querySelectorAll(".memory-frame img").forEach((image, index) => {
+    if (memoryPhotos[index]) image.src = memoryPhotos[index];
+  });
+
   let current = 0;
   let touchStartX = 0;
   let touchStartY = 0;
