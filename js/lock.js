@@ -23,6 +23,12 @@
     if (enteredPassword === SECRET_PASSWORD) {
       error.textContent = "Welcome, my love! ❤️";
 
+      // Start while the successful password submission is still a user gesture,
+      // so browsers that block autoplay allow the background melody to play.
+      if (window.ForeverMusic) {
+        void window.ForeverMusic.start();
+      }
+
       lock.classList.add("unlocked");
 
       setTimeout(() => {
